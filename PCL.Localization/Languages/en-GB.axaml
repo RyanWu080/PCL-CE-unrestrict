@@ -3075,6 +3075,10 @@
     <sys:String x:Key="Setup.Misc.System.ImportSettings.SelectTitle">Select config file</sys:String>
     <sys:String x:Key="Setup.Misc.System.ImportSettings.Success.Message">Settings imported successfully! Please restart PCL CE to apply them...</sys:String>
     <sys:String x:Key="Setup.Misc.System.ImportSettings.Success.Restart">Restart</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints">Reset hint states</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Title">Confirm reset</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Message">Reset all hint states? PCL will restart and this cannot be undone.</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Confirm">Confirm and restart</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines">Real-time log lines</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines.ToolTip">Maximum number of lines displayed in the real-time log feature. Old logs are automatically deleted when exceeded.</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines.Unlimited">Unlimited</sys:String>
@@ -3172,6 +3176,7 @@
     <sys:String x:Key="Setup.Ui.FeatureHide.SubInstance">'Properties' subpages</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.SubSetup">'Settings' subpages</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.SubTools">'Tools' subpages</sys:String>
+    <sys:String x:Key="Setup.Ui.FeatureHide.SubDownload">'Download' subpages</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.TemporaryHint">Press F12 to disable feature hiding settings temporarily. Do not forget it or you will not be able to change the settings back...</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Title">Feature hiding</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.TitleTemporarilyDisabled">Feature hiding (disabled temporarily, press F12 to re-enable)</sys:String>
@@ -3189,6 +3194,7 @@
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.GameManage">Management</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.InstanceSelect">Selection</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.InstanceSelect.ToolTip">Hide the selection and properties buttons below the Launch button.</sys:String>
+    <sys:String x:Key="Setup.Ui.FeatureHide.Item.Installation">Installers</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Java">Java</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Language">Language</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Launch">Launch</sys:String>
@@ -3824,4 +3830,6 @@
     <sys:String x:Key="Setup.Ui.Background.ImageLoadFailed">Failed to load the image, trying to play the file as a video: {0}</sys:String>
     <sys:String x:Key="Setup.Ui.Background.PauseVideo">Pause video backgrounds whilst an instance is running</sys:String>
     <sys:String x:Key="Setup.Ui.Background.PauseVideo.ToolTip">If enabled, the background cannot be refreshed whilst the game is running</sys:String>
+    <sys:String x:Key="Setup.Ui.Background.HardwareAcceleration">Use hardware-accelerated decoding for video backgrounds</sys:String>
+    <sys:String x:Key="Setup.Ui.Background.HardwareAcceleration.ToolTip">Prefer FFmpeg hardware decoding to reduce CPU usage. Falls back to software decoding when unavailable. Hardware decoding may increase VRAM usage.</sys:String>
 </ResourceDictionary>

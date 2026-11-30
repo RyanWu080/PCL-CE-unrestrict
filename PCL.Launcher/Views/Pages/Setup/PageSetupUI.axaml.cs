@@ -62,9 +62,6 @@ public partial class PageSetupUI : MyPageRight, ISetupResetPage
                 ? ffmpegSettings
                 : throw new InvalidOperationException(
                     "BackgroundFfmpegSettings resource is missing.");
-        _FfmpegSettings.StatusThemeChanged += OnFfmpegStatusThemeChanged;
-        OnFfmpegStatusThemeChanged(_FfmpegSettings.FfmpegStatusTheme);
-
         _logoTypeRadios = [RadioLogoType0, RadioLogoType1, RadioLogoType2, RadioLogoType3];
         _homepageRadios = [RadioCustomType0, RadioCustomType3, RadioCustomType1, RadioCustomType2];
         _macTitleBarStyleRadios = [RadioMacTitleBarStyle0, RadioMacTitleBarStyle1];
@@ -608,16 +605,6 @@ public partial class PageSetupUI : MyPageRight, ISetupResetPage
         }
     }
 
-    private void OnFfmpegStatusThemeChanged(BackgroundFfmpegStatusTheme theme)
-    {
-        HintBackgroundFfmpeg.Theme = theme switch
-        {
-            BackgroundFfmpegStatusTheme.Blue => MyHint.Themes.Blue,
-            BackgroundFfmpegStatusTheme.Red => MyHint.Themes.Red,
-            _ => MyHint.Themes.Yellow
-        };
-    }
-
     private static void OpenFolder(string folder)
     {
         Directory.CreateDirectory(folder);
@@ -924,6 +911,10 @@ public partial class PageSetupUI : MyPageRight, ISetupResetPage
                     "Setup.Ui.FeatureHide.Item.Schematic"),
                 new HideCheckDefinition("UiHiddenVersionServer", "Setup.Ui.FeatureHide.Item.Server")
             ]);
+
+        AddHideGroup(
+            "Setup.Ui.FeatureHide.SubDownload", false,
+            [new HideCheckDefinition("UiHiddenDownloadInstall", "Setup.Ui.FeatureHide.Item.Installation")]);
 
         AddHideGroup(
             "Setup.Ui.FeatureHide.SpecificFeature",

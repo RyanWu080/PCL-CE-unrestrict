@@ -3143,6 +3143,10 @@
     <sys:String x:Key="Setup.Misc.System.ImportSettings.SelectTitle">选择配置文件</sys:String>
     <sys:String x:Key="Setup.Misc.System.ImportSettings.Success.Message">配置导入成功！请重启 PCL CE 以应用配置……</sys:String>
     <sys:String x:Key="Setup.Misc.System.ImportSettings.Success.Restart">重启</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints">重置提示状态</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Title">重置确认</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Message">是否要重置提示状态？该操作会重启 PCL 且不可撤销。</sys:String>
+    <sys:String x:Key="Setup.Misc.System.ResetHints.Confirm">确定并重启</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines">实时日志行数</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines.ToolTip">实时日志功能中最大显示行数，超过该值会自动删除旧的日志。</sys:String>
     <sys:String x:Key="Setup.Misc.System.MaxLogLines.Unlimited">无限制</sys:String>
@@ -3241,6 +3245,7 @@
     <sys:String x:Key="Setup.Ui.FeatureHide.SubInstance">子页面 实例设置</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.SubSetup">子页面 设置</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.SubTools">子页面 工具</sys:String>
+    <sys:String x:Key="Setup.Ui.FeatureHide.SubDownload">子页面 下载</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.TemporaryHint">按 F12 即可暂时关闭功能隐藏设置。千万别忘了，要不然设置就改不回来了……</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Title">功能隐藏</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.TitleTemporarilyDisabled">功能隐藏（已暂时关闭，按 F12 以重新启用）</sys:String>
@@ -3258,6 +3263,7 @@
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.GameManage">管理</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.InstanceSelect">实例管理</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.InstanceSelect.ToolTip">隐藏启动按钮下方的实例选择与实例设置入口。</sys:String>
+    <sys:String x:Key="Setup.Ui.FeatureHide.Item.Installation">安装包</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Java">Java</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Language">语言</sys:String>
     <sys:String x:Key="Setup.Ui.FeatureHide.Item.Launch">启动</sys:String>
@@ -3833,4 +3839,6 @@
     <sys:String x:Key="Setup.Ui.Background.ImageLoadFailed">图片加载失败，尝试将文件作为视频播放：{0}</sys:String>
     <sys:String x:Key="Setup.Ui.Background.PauseVideo">游戏启动后暂停视频背景，游戏退出后重新播放</sys:String>
     <sys:String x:Key="Setup.Ui.Background.PauseVideo.ToolTip">若启用此项设置，游戏时将无法刷新背景</sys:String>
+    <sys:String x:Key="Setup.Ui.Background.HardwareAcceleration">视频背景使用硬件加速解码</sys:String>
+    <sys:String x:Key="Setup.Ui.Background.HardwareAcceleration.ToolTip">优先使用 FFmpeg 硬件解码以降低 CPU 占用；硬件不可用时自动回退到软件解码。硬件解码可能增加显存占用。</sys:String>
 </ResourceDictionary>
