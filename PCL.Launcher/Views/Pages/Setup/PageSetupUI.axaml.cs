@@ -7,6 +7,7 @@ using Avalonia.VisualTree;
 using PCL.Core.App;
 using PCL.Core.App.Configuration;
 using PCL.Core.App.Localization;
+using PCL.Core.App.Media;
 using PCL.Core.App.Tools;
 using PCL.Core.Media;
 using PCL.Core.Platform;
@@ -227,6 +228,7 @@ public partial class PageSetupUI : MyPageRight, ISetupResetPage
         };
         BtnCustomTutorial.Click += (_, _) =>
             Basics.OpenPath("https://docs.pclc.cc/ce/customization/xaml-format");
+        BtnCustomFolder.Click += (_, _) => OpenFolder(Paths.Data);
 
         BuildHideGrid();
         BuildThemeColorItems();
